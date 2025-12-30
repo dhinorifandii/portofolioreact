@@ -232,7 +232,7 @@ export default function Home() {
                 </div>
               </div>
             </div>
-            <div className="md:col-span-5 lg:col-span-6 relative h-64 sm:h-80 md:h-full">
+            <div className="md:col-span-5 lg:col-span-6 relative h-64 sm:h-80 md:h-full mb-20 md:mb-0">
               <Lanyard position={[0, 0, 15]} gravity={[0, -40, 0]} /> 
             </div>
           </div>
